@@ -23,6 +23,7 @@ use std.math
 use dfcell
 use dfcolumn
 use dftable
+use dffault
 
 // One column's summary, with every number that may not exist typed as
 // not existing.

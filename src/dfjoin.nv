@@ -20,6 +20,7 @@
 use dfcell
 use dfcolumn
 use dftable
+use dffault
 
 // Which rows survive a join.
 //

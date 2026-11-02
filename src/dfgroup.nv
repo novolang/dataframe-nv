@@ -22,6 +22,7 @@
 use dfcell
 use dfcolumn
 use dftable
+use dffault
 
 // A frame split into groups, as positions into that frame.
 //

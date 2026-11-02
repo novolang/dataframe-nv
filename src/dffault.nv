@@ -22,6 +22,10 @@
 //     let e = DfNoSuchColumn("weight")
 //     println(e.message())
 // ```
+
+use dfcell
+
+// Why a frame operation failed, as a value the caller matches on.
 pub enum DfFault
     // A column the frame does not have.  The name is what the caller
     // typed, so a typo shows as itself rather than as a position.

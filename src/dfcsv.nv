@@ -15,6 +15,7 @@
 
 use dfcell
 use dftable
+use dffault
 
 // A frame from csv-nv's header and records, with the kinds named.
 //

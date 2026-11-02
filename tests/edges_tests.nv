@@ -19,6 +19,7 @@ use ndint
 use reader
 use writer
 use dialect
+use dffault
 
 // [true, _, false] with the middle missing.
 fn flags() -> DfColumn

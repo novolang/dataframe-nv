@@ -4,12 +4,12 @@
 source = "registry"
 url = "https://registry.novo-lang.org"
 req = "^0.2.1"
-version = "0.2.1"
-hash = "e0c4b12ee3bb0ac1cf7012e54b03c29c7538782ad9fbb10012caa8ae8962e6f5"
+version = "0.2.2"
+hash = "52d95975b6d0443e977e3b2109b9c1977711a6203232a9c00073b7121bddf1b9"
 
 [ndarray-nv]
 source = "registry"
 url = "https://registry.novo-lang.org"
 req = "^0.1.4"
-version = "0.1.4"
-hash = "e7a67642411a0e62f88f53f54b4749e3c83b34a892ba568f40c49f5b538e1cff"
+version = "0.1.5"
+hash = "c88c23fdf1ceade0cfc16b56679ded6743bb5277612116871a6ec11923578f5b"

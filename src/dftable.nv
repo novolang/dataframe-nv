@@ -21,6 +21,7 @@ use dfcell
 use dfcolumn
 use ndbool
 use ndshape
+use dffault
 
 // Named columns over one shared length.
 //

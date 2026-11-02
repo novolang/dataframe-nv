@@ -44,6 +44,7 @@ use ndfloat
 use ndint
 use ndbool
 use ndshape
+use dffault
 
 // One named column: its values, and which of them are there.
 //
