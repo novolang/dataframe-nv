@@ -4,8 +4,8 @@
 source = "registry"
 url = "https://registry.novo-lang.org"
 req = "^0.2.1"
-version = "0.2.2"
-hash = "52d95975b6d0443e977e3b2109b9c1977711a6203232a9c00073b7121bddf1b9"
+version = "0.2.3"
+hash = "5e290dc046925710937bd0667e7ffb4d245cd6ba050030ab6ce6a12069599bed"
 
 [ndarray-nv]
 source = "registry"
